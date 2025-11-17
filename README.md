@@ -56,11 +56,18 @@ productos = pd.DataFrame({
     'precio': [1200, 25, 80, 300],
     'categoria': ['Electrónica', 'Accesorios', 'Accesorios', 'Electrónica']
 })
-
+# Imprimir los datasets creados
+print("Datasets creados:")
+print(f"Ventas: {ventas.shape}")
+print(f"Clientes: {clientes.shape}")
+print(f"Productos: {productos.shape}")
+# Mostrar los datasets con tabulatex|
 print(tabulate(ventas, headers="keys", tablefmt="rounded_outline"))
 print(tabulate(clientes, headers="keys", tablefmt="rounded_outline"))
 print(tabulate(productos, headers="keys", tablefmt="rounded_outline"))
 ```
+![Resultados](img/dataset.png)
+
 ## Filtrado avanzado con query():
 ```python
 # =============================================================
@@ -79,6 +86,7 @@ print(f"Productos caros (>= {precio_limite}): {productos_caros['nombre'].tolist(
 print(tabulate(productos_caros, headers="keys", tablefmt="rounded_outline"))
 
 ```
+
 ## Agrupación y agregación:
 
 ```python
@@ -131,6 +139,7 @@ ventas_por_ciudad = analisis_completo.groupby('ciudad')['total'].sum().reset_ind
 print(tabulate(ventas_por_ciudad, headers="keys", tablefmt="rounded_outline"))
 
 ```
+
 ## Filtrado Final
 ```python
 # =============================================================

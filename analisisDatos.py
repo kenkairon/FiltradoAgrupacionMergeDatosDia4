@@ -37,7 +37,6 @@ print(tabulate(ventas, headers="keys", tablefmt="rounded_outline"))
 print(tabulate(clientes, headers="keys", tablefmt="rounded_outline"))
 print(tabulate(productos, headers="keys", tablefmt="rounded_outline"))
 
-
 # =============================================================
 # FILTRADO AVANZADO
 # =============================================================
