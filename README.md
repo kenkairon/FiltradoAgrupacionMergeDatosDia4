@@ -1,27 +1,26 @@
-## **Ejercicio**: Análisis completo combinando filtrado, agrupación y merge
+# **Ejercicio**: Análisis completo combinando filtrado, agrupación y merge
 
 Ejercicio práctico para aplicar los conceptos aprendidos.
 | Autor            | Fecha        | Día |
 |------------------|--------------|----------|
 | **Carlos Vásquez** |17 Noviembre 2025 | 4|
 
-# Verificar instalación existente
-python --version
-
-# Crear entorno virtual
+## Crear entorno Virtual
+```sh
 python -m venv analisis_datos_env
-
-# Activar entorno
+```
+## Activar entorno Virtual
+```sh
 analisis_datos_env\Scripts\activate
+```
+## Instalar bibliotecas esenciales:
 
-# Instalar bibliotecas esenciales:
-
-# Instalar NumPy,Pandas,Matplotlib,Jupyter,Tabulate 
+##  Instalar NumPy,Pandas,Matplotlib,Jupyter,Tabulate 
 ```sh
 pip install numpy pandas matplotlib jupyter tabulate
 ```
 
-# Guardar dependencias 
+## Guardar dependencias 
 ```sh
 pip freeze > requeriments.txt
 ```
